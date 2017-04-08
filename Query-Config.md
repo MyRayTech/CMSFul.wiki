@@ -1,4 +1,5 @@
-You can grab the whole config array in any controller or service and even in Twig templates.
+You can grab the whole config database in any controller or service and even in Twig templates.
+No database connection information should be put in the database. Keep those config in application/config/parameters.yml
 
 From within a controller: 
 
