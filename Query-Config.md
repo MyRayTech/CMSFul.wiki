@@ -1,5 +1,3 @@
-# Querying Config #
-
 You can grab the whole config array in any controller or service and even in Twig templates.
 
 From within a controller: 
