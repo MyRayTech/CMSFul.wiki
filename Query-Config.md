@@ -5,7 +5,7 @@ From within a controller:
     $config = $this->getParameter('config');
     $config['sitename'];
 
-From the Service: 
+  From the Service (can be from within the controller also): 
 
     $config = $this->get('cms.config');
     $config->get('sitename');
