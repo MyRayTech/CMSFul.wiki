@@ -10,6 +10,7 @@ From within a controller:
 
     $config = $this->get('cms.config');
     $config->get('sitename');
+    $config->set(['key' => 'sitename', 'value' => 'CMSFul']);
 
 From within a template:
 
