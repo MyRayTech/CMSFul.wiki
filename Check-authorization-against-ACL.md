@@ -1,4 +1,4 @@
-You are able to for if a user is authorized to see or use certain methods or functions.
+You are able to check if a user is authorized to see or use certain methods or functions.
 
 From within a controller  
 
